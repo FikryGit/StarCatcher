@@ -18,3 +18,6 @@ CONFIG pada game.js mengatur durasi, kecepatan, interval kemunculan, peluang met
 
 ## Hak penggunaan
 Kode dan aset contoh ini boleh dipakai, dimodifikasi dan dipublikasikan untuk pembelajaran. Jangan mengaku sebagai pembuat tunggal jika ketentuan tugas meminta pengungkapan bantuan. Cantumkan perubahan Anda di README.
+
+Link Game:
+https://fikrygit.github.io/StarCatcher/
